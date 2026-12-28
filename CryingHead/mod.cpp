@@ -1,0 +1,11 @@
+name = "Crying Head";
+picture = "";
+logo = "";
+logoSmall = "";
+logoOver = "";
+tooltip = "Crying Head — mutant creature framework";
+overview = "A configurable mutant creature for DayZ.";
+action = "";
+author = "Project 45";
+authorID = "0";
+version = "0.1";

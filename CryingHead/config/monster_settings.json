@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "monsterId": "CryingHead",
+  "enabled": true,
+  "entity": {
+    "modelSource": "source/Robo_head.fbx",
+    "visualDesignLocked": true,
+    "targetHeightMeters": 0.55,
+    "targetHeightNote": "Initial scale estimate only; verify against survivor skeleton in Object Builder/Workbench."
+  },
+  "senses": {
+    "visionRangeMeters": 60.0,
+    "hearingRangeMeters": 60.0,
+    "targetsPlayersOnly": true
+  },
+  "combat": {
+    "attackMode": "leap_ram",
+    "grabPlayer": false,
+    "hitsToKillFullHealthPlayer": 6,
+    "damagePerHit": 17.0,
+    "damageNote": "Starting balance estimate. Validate against current DayZ health/damage zones and adjust in server tests.",
+    "health": 500.0,
+    "specialWeaponResistance": {
+      "enabled": true,
+      "note": "Implement through tested damage handling; do not assume this JSON alone changes damage."
+    }
+  },
+  "movement": {
+    "pursueTarget": true,
+    "trackLastKnownTarget": true,
+    "leapAttack": true,
+    "speedMultiplier": 1.0
+  },
+  "spawning": {
+    "zones": ["cities", "contaminated_areas"],
+    "frequency": "high",
+    "groupChance": 0.25,
+    "groupMin": 4,
+    "groupMax": 5,
+    "note": "Spawn frequency and zone integration require server-side implementation and economy validation."
+  },
+  "loot": {
+    "meatEnabled": true,
+    "biomaterialsEnabled": true,
+    "biomaterialDropChance": 0.65
+  },
+  "audio": {
+    "idle": [],
+    "move": [],
+    "detect": [],
+    "chase": [],
+    "prepareLeap": [],
+    "leap": [],
+    "impact": [],
+    "hurt": [],
+    "death": []
+  }
+}

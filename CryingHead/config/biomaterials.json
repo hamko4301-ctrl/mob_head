@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "materials": [
+    {
+      "id": "MutatedFlesh",
+      "displayName": "Мутировавшая плоть",
+      "description": "Базовый органический материал мутантов."
+    },
+    {
+      "id": "BiologicalFluid",
+      "displayName": "Биологическая жидкость",
+      "description": "Жидкий биологический реагент."
+    },
+    {
+      "id": "MutatedTissue",
+      "displayName": "Мутировавшая ткань",
+      "description": "Плотная ткань с аномальными свойствами."
+    },
+    {
+      "id": "OrganicGland",
+      "displayName": "Органическая железа",
+      "description": "Специализированный биологический орган."
+    },
+    {
+      "id": "MutationConcentrate",
+      "displayName": "Концентрат мутации",
+      "description": "Редкий концентрированный биоматериал."
+    }
+  ]
+}
