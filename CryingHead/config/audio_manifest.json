@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "note": "Manifest only. Audio recordings have not yet been supplied or generated. Add original or licensed nonverbal creature sounds.",
+  "events": [
+    {
+      "id": "idle",
+      "purpose": "Low-level breathing, wet clicks, distant throat resonance",
+      "variations": 3,
+      "loop": true
+    },
+    {
+      "id": "move",
+      "purpose": "Small irregular footfalls, scraping, short chitter",
+      "variations": 4,
+      "loop": false
+    },
+    {
+      "id": "detect",
+      "purpose": "Sudden distorted recognition call",
+      "variations": 3,
+      "loop": false
+    },
+    {
+      "id": "chase",
+      "purpose": "Aggressive repeated nonhuman vocalization",
+      "variations": 4,
+      "loop": true
+    },
+    {
+      "id": "prepare_leap",
+      "purpose": "Tense inhale, body/limb loading, short rasp",
+      "variations": 3,
+      "loop": false
+    },
+    {
+      "id": "leap",
+      "purpose": "Sharp guttural burst and air movement",
+      "variations": 3,
+      "loop": false
+    },
+    {
+      "id": "impact",
+      "purpose": "Wet blunt collision sound",
+      "variations": 4,
+      "loop": false
+    },
+    {
+      "id": "hurt",
+      "purpose": "Pain shriek, distorted squeal, breath interruption",
+      "variations": 4,
+      "loop": false
+    },
+    {
+      "id": "death",
+      "purpose": "Long dying exhalation and final throat rattle",
+      "variations": 2,
+      "loop": false
+    }
+  ],
+  "mixing": {
+    "spatial": "3D positional",
+    "randomizePitch": true,
+    "avoidRepetition": true,
+    "distanceMeters": 60,
+    "note": "Tune attenuation and concurrency in DayZ SoundSet/SoundShaders after assets are added."
+  }
+}

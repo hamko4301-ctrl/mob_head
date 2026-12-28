@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "existingInSourceFbx": [
+    {
+      "clip": "Idle",
+      "status": "present_in_fbx",
+      "reuse": "inspect_and_retarget"
+    },
+    {
+      "clip": "walk",
+      "status": "present_in_fbx",
+      "reuse": "inspect_and_retarget"
+    }
+  ],
+  "requiredGameClips": [
+    {
+      "clip": "detect",
+      "status": "needs_creation_or_retarget",
+      "notes": "Short alert pose; preserve silhouette."
+    },
+    {
+      "clip": "chase",
+      "status": "needs_creation_or_retarget",
+      "notes": "Fast scuttling locomotion; retain original limb count and arrangement."
+    },
+    {
+      "clip": "prepare_leap",
+      "status": "needs_creation_or_retarget",
+      "notes": "Compress body/legs and load weight before launch."
+    },
+    {
+      "clip": "leap",
+      "status": "needs_creation_or_retarget",
+      "notes": "Forward/upward ballistic movement; game collision determines damage."
+    },
+    {
+      "clip": "land_recover",
+      "status": "needs_creation_or_retarget",
+      "notes": "Brief recovery after missed or successful leap."
+    },
+    {
+      "clip": "hurt",
+      "status": "needs_creation_or_retarget",
+      "notes": "Short reaction; no mesh deformation beyond rig animation."
+    },
+    {
+      "clip": "death",
+      "status": "needs_creation_or_retarget",
+      "notes": "Death/fall sequence."
+    }
+  ],
+  "constraints": [
+    "Do not add, remove, or visually redesign body parts or limbs.",
+    "Use the existing 70-bone rig as the starting point; verify hierarchy and weights before retargeting.",
+    "FBX animation stack names do not guarantee game-ready clips.",
+    "Use server-authoritative movement and collision for leap damage."
+  ]
+}
