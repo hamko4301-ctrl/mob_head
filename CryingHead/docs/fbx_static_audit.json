@@ -1,0 +1,82 @@
+{
+  "source": "source/Robo_head.fbx",
+  "format": "Binary FBX 7400",
+  "exporter": "Blender (stable FBX IO) 3.4.1",
+  "static_binary_parse": true,
+  "geometries": [
+    {
+      "name": "Monster",
+      "type": "Mesh",
+      "vertices": 3731,
+      "polygons": 3442,
+      "triangles": 6734,
+      "polygon_types": {
+        "quads": 3292,
+        "triangles": 150
+      },
+      "local_vertex_bounds": {
+        "min": [
+          -2.190383,
+          -2.056448,
+          -1.787333
+        ],
+        "max": [
+          2.200756,
+          3.035749,
+          2.057209
+        ],
+        "size": [
+          4.391139,
+          5.092196,
+          3.844542
+        ]
+      }
+    },
+    {
+      "name": "Плоскость",
+      "type": "Mesh",
+      "vertices": 290,
+      "polygons": 320,
+      "triangles": 576,
+      "polygon_types": {
+        "quads": 256,
+        "triangles": 64
+      },
+      "note": "Additional mesh object in FBX scene; inspect visually before deciding whether it is part of the asset. Not removed."
+    }
+  ],
+  "models": {
+    "total": 73,
+    "mesh": 2,
+    "null": 1,
+    "limb_nodes": 70
+  },
+  "skin_deformers": {
+    "skin": 1,
+    "clusters": 70
+  },
+  "animation": {
+    "animation_stacks_total": 3,
+    "named_stacks": [
+      "Idle",
+      "walk"
+    ],
+    "animation_curve_nodes": 639,
+    "animation_curves": 1917,
+    "note": "FBX contains animation data. Clips must still be visually checked and mapped to a DayZ-compatible rig/state machine."
+  },
+  "uv_layers": "FBX contains UV layer data; Blender audit script can confirm names/count per imported mesh.",
+  "limits": [
+    "Static binary FBX structure parse, not a visual inspection or Blender import.",
+    "Bounds are raw geometry local coordinates and do not prove final in-game height; transforms, unit scale, armature transforms and axis conversion must be checked.",
+    "Do not resize or delete the extra mesh until it is visually identified in Blender.",
+    "Existing rig/animation data must be tested before deciding whether to reuse or create additional animation clips."
+  ],
+  "next_actions": [
+    "Run tools/audit_fbx.py in Blender and inspect the model visually.",
+    "Compare model with DayZ survivor reference rig in Object Builder.",
+    "Verify whether the second mesh is intentional or an export artifact.",
+    "Validate the 70-bone rig and existing Idle/walk clips; create leap/impact/hurt/death clips only if absent or unsuitable.",
+    "Create P3D Resolution, Geometry, Fire Geometry and required additional LODs in Object Builder."
+  ]
+}
